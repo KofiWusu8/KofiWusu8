@@ -1,16 +1,21 @@
-## Hi there 👋
+# Senior Blockchain Engineer
 
-<!--
-**KofiWusu8/KofiWusu8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building EVM infrastructure on Ethereum: Layer 2 rollups, bridges and the tooling around them.
 
-Here are some ideas to get you started:
+## Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- EVM and Layer 2 architecture
+- Solidity smart contracts
+- Rollups, sequencers and data availability
+- Cross-chain bridges and messaging
+- Go and TypeScript for node and SDK work
+
+## Currently building
+
+An EVM Layer 2 on Ethereum, built in public over 30 days with daily commits: contracts, sequencer, batcher, bridge, SDK and dashboard, settling to Ethereum testnet first.
+
+## Principles
+
+- Testnet first. No mainnet, no real funds, without security review.
+- Tested code over empty commits.
+- Open source and documented decisions.
