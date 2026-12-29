@@ -12,7 +12,7 @@ Building EVM infrastructure on Ethereum: Layer 2 rollups, bridges and the toolin
 
 ## Currently building
 
-An EVM Layer 2 on Ethereum, built in public over 30 days with daily commits: contracts, sequencer, batcher, bridge, SDK and dashboard, settling to Ethereum testnet first.
+**EVM Layer**, an OP Stack Layer 2 on Ethereum: low-cost EVM execution, ETH gas, a canonical bridge, SDK and network dashboard. Currently in the Sepolia testnet phase, with mainnet gated on a reliable public testnet and independent security review.
 
 ## Principles
 
